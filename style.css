@@ -82,3 +82,15 @@ table td{
 .delete-btn:hover{
     background:darkred;
 }
+.profile-section{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+textarea{
+    height:80px;
+    resize:none;
+    padding:10px;
+}
